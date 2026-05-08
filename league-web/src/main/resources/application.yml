@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+spring:
+  application:
+    name: league-middle-office
+  cloud:
+    config:
+      enabled: false
+    nacos:
+      config:
+        enabled: false
+      discovery:
+        enabled: false
+
+league:
+  archive:
+    retention-days: 180
+  export:
+    retention-days: 30
